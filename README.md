@@ -2,7 +2,7 @@
 
 ```mermaid
 flowchart LR
-  subgraph "win-app / note"
+  subgraph "win-app / note (カレー)"
     direction LR
     note_app["app"]
     note_features["common<br/>func1"]
