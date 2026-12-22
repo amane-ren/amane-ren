@@ -17,14 +17,14 @@ flowchart LR
     calc_app --> calc_common & calc_func1
   end
 
-  subgraph "cs-biz-lib / custom1"
+  subgraph "cs-lib / custom1"
     direction LR
     custom1_lib["lib"]
     custom1_common["common"]
     custom1_func1["func1"]
     custom1_lib --> custom1_common & custom1_func1
   end
-  subgraph "cs-biz-lib / common"
+  subgraph "cs-lib / common"
     direction LR
     common_lib["lib"]
     common_lib_common["common"]
