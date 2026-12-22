@@ -32,7 +32,7 @@ flowchart LR
     common_lib --> common_lib_common & common_lib_func1
   end
 
-  subgraph "cs-mod-lib / json"
+  subgraph "cs-mod / json"
     direction LR
     json_if["cs-mod"]
     json_impl_1["json-sub1-mod"]
@@ -40,7 +40,7 @@ flowchart LR
     json_if --> json_impl_1 & json_impl_2
   end
 
-  subgraph "cs-mod-lib / db"
+  subgraph "cs-mod / db"
     direction LR
     db_if["cs-mod"]
     db_impl_1["db-sub1-mod"]
