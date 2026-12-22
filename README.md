@@ -5,61 +5,49 @@ flowchart LR
   subgraph "win-app / note"
     direction LR
     note_app["app"]
-    note_common["common"]
-    note_func1["func1"]
-    note_app --> note_common & note_func1
+    note_features["common<br/>func1"]
+    note_app --> note_features
   end
   subgraph "win-app / calc"
     direction LR
     calc_app["app"]
-    calc_common["common"]
-    calc_func1["func1"]
-    calc_app --> calc_common & calc_func1
+    calc_features["common<br/>func1"]
+    calc_app --> calc_features
   end
 
   subgraph "cs-lib / custom1"
     direction LR
     custom1_lib["lib"]
-    custom1_common["common"]
-    custom1_func1["func1"]
-    custom1_lib --> custom1_common & custom1_func1
+    custom1_features["common<br/>func1"]
+    custom1_lib --> custom1_features
   end
   subgraph "cs-lib / common"
     direction LR
     common_lib["lib"]
-    common_lib_common["common"]
-    common_lib_func1["func1"]
-    common_lib --> common_lib_common & common_lib_func1
+    common_features["common<br/>func1"]
+    common_lib --> common_features
   end
 
   subgraph "cs-mod / json"
     direction LR
     json_if["cs-mod"]
-    json_impl_1["json-sub1-mod"]
-    json_impl_2["json-sub2-mod"]
-    json_if --> json_impl_1 & json_impl_2
+    json_impls["json-sub1-mod<br/>json-sub2-mod"]
+    json_if --> json_impls
   end
 
   subgraph "cs-mod / db"
     direction LR
     db_if["cs-mod"]
-    db_impl_1["db-sub1-mod"]
-    db_impl_2["db-sub2-mod"]
-    db_if --> db_impl_1 & db_impl_2
+    db_impls["db-sub1-mod<br/>db-sub2-mod"]
+    db_if --> db_impls
   end
 
-  note_common --> custom1_lib
-  note_func1 --> custom1_lib
-  calc_common --> common_lib
-  calc_func1 --> common_lib
+  note_features --> custom1_lib
+  calc_features --> common_lib
 
-  custom1_lib --> json_if & db_if
-  common_lib --> json_if & db_if
-  custom1_common --> json_if & db_if
-  custom1_func1 --> json_if & db_if
-  common_lib_common --> json_if & db_if
-  common_lib_func1 --> json_if & db_if
+  custom1_features --> json_if & db_if
+  common_features --> json_if & db_if
 
   classDef dashed stroke-dasharray:5 5
-  class note_common,note_func1,calc_common,calc_func1,custom1_common,custom1_func1,common_lib_common,common_lib_func1,json_impl_1,json_impl_2,db_impl_1,db_impl_2 dashed
+  class note_features,calc_features,custom1_features,common_features,json_impls,db_impls dashed
 ```
